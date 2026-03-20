@@ -1,0 +1,15 @@
+CREATE DATABASE contactesad;
+GO
+
+USE contactesad;
+
+CREATE TABLE Contacts (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    Name VARCHAR(25) NOT NULL,
+    LastName VARCHAR(25) NOT NULL,
+    Address VARCHAR(250),
+    Email VARCHAR(50) NOT NULL,
+    Gender CHAR(1),
+    Age INT,
+    IsFavorite BIT NOT NULL DEFAULT 0
+);
